@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!--
+Name: Your Name
+File: index.html
+Date: 03 December 2026
+Feedback form for "the little house in the woods": a structured HTML form
+with radio buttons, checkboxes, drop-down menus, a text area and contact
+detail inputs.
+-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Forms challenge</title>
+    <link href="style.css" rel="stylesheet">
+  </head>
+  <body>
+    <h1>We want your feedback!</h1>
+
+    <p>
+      We're very excited that you visited the
+      <a href="#">little house in the woods</a>, and we want to hear what you
+      thought of it! Please fill in the below sections. You don't need to
+      provide your name or contact details, but if you do, we'll enter you
+      into a <a href="#">prize draw</a> where you'll have a chance to win
+      prizes.
+    </p>
+
+    <!-- the decorative woodland image is now a CSS background on the form (stretch goal) -->
+    <form>
+      <section class="form-section">
+        <h2>Facilities</h2>
+
+        <fieldset>
+          <legend>Was the porridge</legend>
+          <input type="radio" id="porridge-hot" name="porridge" value="too-hot" checked>
+          <label for="porridge-hot">Too hot?</label>
+          <input type="radio" id="porridge-cold" name="porridge" value="too-cold">
+          <label for="porridge-cold">Too cold?</label>
+          <input type="radio" id="porridge-right" name="porridge" value="just-right">
+          <label for="porridge-right">Just right?</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Were the beds</legend>
+          <input type="radio" id="beds-hard" name="beds" value="too-hard" checked>
+          <label for="beds-hard">Too hard?</label>
+          <input type="radio" id="beds-soft" name="beds" value="too-soft">
+          <label for="beds-soft">Too soft?</label>
+          <input type="radio" id="beds-right" name="beds" value="just-right">
+          <label for="beds-right">Just right?</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Describe the chairs (select all you agree with)</legend>
+          <input type="checkbox" id="chairs-comfy" name="chairs" value="comfy">
+          <label for="chairs-comfy">Comfy</label>
+          <input type="checkbox" id="chairs-luxurious" name="chairs" value="luxurious">
+          <label for="chairs-luxurious">Luxurious</label>
+          <input type="checkbox" id="chairs-hitech" name="chairs" value="hi-tech">
+          <label for="chairs-hitech">Hi-tech</label>
+          <input type="checkbox" id="chairs-pretty" name="chairs" value="pretty">
+          <label for="chairs-pretty">Pretty</label>
+          <input type="checkbox" id="chairs-majestic" name="chairs" value="majestic">
+          <label for="chairs-majestic">Majestic</label>
+        </fieldset>
+      </section>
+
+      <section class="form-section">
+        <h2>About your hosts</h2>
+
+        <div class="separator">
+          <label for="favorite-bear">Who's your favorite bear?</label>
+          <select id="favorite-bear" name="favorite-bear">
+            <option value="papa">Papa bear</option>
+            <option value="mama">Mama bear</option>
+            <option value="junior">Junior</option>
+            <option value="dozer">Dozer</option>
+          </select>
+        </div>
+
+        <div class="separator">
+          <label for="greeting">Which greeting did you prefer?</label>
+          <select id="greeting" name="greeting">
+            <option value="wave">Wave</option>
+            <option value="friendly">Friendly greeting</option>
+            <option value="growl">Growl</option>
+            <option value="claw-marks">Claw marks in the door</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <h2>Any other feedback?</h2>
+
+        <label for="comments">Give us your comments</label>
+        <br>
+        <textarea id="comments" name="comments"></textarea>
+      </section>
+
+      <section class="form-section">
+        <h2>Your details</h2>
+
+        <div class="separator">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name">
+        </div>
+
+        <div class="separator">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email">
+        </div>
+
+        <div class="separator">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel">
+        </div>
+      </section>
+
+      <div class="form-section">
+        <button type="submit">Submit</button>
+      </div>
+    </form>
+  </body>
+</html>

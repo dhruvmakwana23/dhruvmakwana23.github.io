@@ -1,0 +1,58 @@
+/*
+Name: Dhruv Makwana 
+File: style.css
+Date: 03 December 2026
+Styles for the Silly Story Generator page.
+*/
+
+/* Page layout */
+
+body {
+  font: 1.2em / 1.5 system-ui;
+  margin: 0 auto;
+  width: 500px;
+}
+
+h1 {
+  font-size: 1.8em;
+  margin: 20px 0 0;
+}
+
+/* Form controls */
+
+fieldset {
+  border: 0;
+}
+
+fieldset,
+legend {
+  padding: 0;
+  margin: 0;
+}
+
+input[type="text"] {
+  margin-top: 5px;
+  padding: 5px;
+  width: 50%;
+  display: block;
+}
+
+div,
+fieldset {
+  margin-top: 20px;
+}
+
+button {
+  font: inherit;
+  padding: 5px 15px;
+  cursor: pointer;
+}
+
+/* Story output paragraph (hidden until a story is generated) */
+
+p {
+  margin-top: 10px;
+  background: #ffc125;
+  padding: 20px;
+  visibility: hidden;
+}
