@@ -1,3 +1,11 @@
+/*
+Name: Dhruv Makwana
+File: main.js
+Date: 13 December 2026
+JavaScript for the wildlife website page: shows/hides the comments section
+and adds new comments submitted through the comment form.
+*/
+
 // functionality for showing/hiding the comments section
 
 const showHideBtn = document.querySelector('.show-hide');
