@@ -7,6 +7,8 @@ and adds new comments submitted through the comment form.
 */
 
 // functionality for showing/hiding the comments section
+// (the control is now a real <button>, so it can be focused with Tab and
+// activated with Enter/Space; aria-expanded tells screen readers its state)
 
 const showHideBtn = document.querySelector('.show-hide');
 const commentWrapper = document.querySelector('.comment-wrapper');
@@ -17,9 +19,11 @@ showHideBtn.onclick = function() {
   let showHideText = showHideBtn.textContent;
   if(showHideText === 'Show comments') {
     showHideBtn.textContent = 'Hide comments';
+    showHideBtn.setAttribute('aria-expanded', 'true');
     commentWrapper.style.display = 'block';
   } else {
     showHideBtn.textContent = 'Show comments';
+    showHideBtn.setAttribute('aria-expanded', 'false');
     commentWrapper.style.display = 'none';
   }
 };

@@ -31,7 +31,7 @@ h1, h2, h3 {
   color: #2a2a2a;
 }
 
-p, input, li, table, label {
+p, input, li, table, label, button {
   font-family: 'Open Sans Condensed', sans-serif;
   color: #2a2a2a;
 }
@@ -51,6 +51,13 @@ h2 {
 
 h3 {
   font-size: 2.2rem;
+}
+
+h4 {
+  font-family: 'Open Sans Condensed', sans-serif;
+  font-size: 1.8rem;
+  color: #2a2a2a;
+  margin-bottom: 0;
 }
 
 p, li, table {
@@ -169,8 +176,19 @@ table {
   border-collapse: collapse;
 }
 
+caption {
+  padding: 10px;
+  font-weight: bold;
+  text-align: left;
+  background-color: white;
+}
+
 th, td {
   padding: 10px;
+}
+
+th[scope="row"] {
+  text-align: left;
 }
 
 td {
@@ -205,6 +223,14 @@ audio {
 
 .show-hide {
   cursor: pointer;
+  display: block;
+}
+
+/* audio transcript */
+
+.transcript {
+  margin: 10px auto 20px;
+  width: 500px;
 }
 
 .comments h2 {
