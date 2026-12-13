@@ -26,7 +26,7 @@ body {
 
 /* || typography */
 
-font[size="7"], font[size="6"], font[size="5"] {
+h1, h2, h3 {
   font-family: 'Sonsie One', cursive;
   color: #2a2a2a;
 }
@@ -36,19 +36,20 @@ p, input, li, table, label {
   color: #2a2a2a;
 }
 
-font[size="7"] {
+h1 {
+  margin: 0;
   font-size: 4rem;
   text-align: center;
   color: white;
   text-shadow: 2px 2px 10px black;
 }
 
-font[size="6"] {
+h2 {
   font-size: 3rem;
   text-align: center;
 }
 
-font[size="5"] {
+h3 {
   font-size: 2.2rem;
 }
 
@@ -59,8 +60,26 @@ p, li, table {
 
 /* || header layout */
 
-div[class="nav"], article, footer, .secondary {
-  background-color: green;
+/* Color contrast check (WebAIM Color Contrast Checker, WCAG 2 AA needs 4.5:1 for normal text):
+   BEFORE:
+     body text #2a2a2a on green (#008000)        = 2.79:1  FAIL
+     nav links black (#000000) on green (#008000) = 4.09:1  FAIL
+     main heading white (#ffffff) on #dde         = 1.34:1  FAIL
+   AFTER:
+     body text #2a2a2a on white (#ffffff)         = 14.35:1 PASS (AA and AAA)
+     nav links black (#000000) on white (#ffffff) = 21:1    PASS (AA and AAA)
+     main heading white (#ffffff) on #1b5e20      = 7.87:1  PASS (AA and AAA)
+     table text #2a2a2a on #dde / #def            = 10.7:1 / 12.13:1 PASS
+     button text white (#ffffff) on #333          = 12.63:1 PASS */
+
+header {
+  background-color: #1b5e20;
+  padding: 20px 10px;
+  margin-bottom: 10px;
+}
+
+nav, article, footer, .secondary {
+  background-color: white;
 }
 
 article, footer, .secondary {
@@ -71,28 +90,27 @@ article {
   margin-right: 10px;
 }
 
-div[class="nav"] {
+nav {
   height: 50px;
-  background-color: ff80ff;
   display: flex;
   padding: 1% 0;
   margin-bottom: 10px;
 }
 
-div[class="nav"] ul {
+nav ul {
   padding: 0;
   list-style-type: none;
   flex: 2;
   display: flex;
 }
 
-div[class="nav"] li {
+nav li {
   display: inline;
   text-align: center;
   flex: 1;
 }
 
-div[class="nav"] a {
+nav a {
   display: inline-block;
   font-size: 2rem;
   text-transform: uppercase;
@@ -100,7 +118,7 @@ div[class="nav"] a {
   color: black;
 }
 
-div[class="nav"] .search {
+nav .search {
   flex: 1;
   display: flex;
   align-items: center;
@@ -189,11 +207,11 @@ audio {
   cursor: pointer;
 }
 
-.comments font[size="6"] {
+.comments h2 {
   font-size: 2rem;
 }
 
-.comments font[size="6"]:nth-of-type(2) {
+.comments h2:nth-of-type(2) {
   margin-bottom: 0;
 }
 
