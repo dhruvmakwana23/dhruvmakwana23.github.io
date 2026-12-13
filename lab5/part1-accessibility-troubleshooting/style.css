@@ -208,6 +208,11 @@ tbody tr:nth-child(odd) {
 img, audio {
   display: block;
   margin: 0 auto;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
 }
 
 audio {
@@ -299,4 +304,69 @@ audio {
 
 .comment-container li p:nth-child(2) {
   flex: 5;
+}
+
+/* || Extra accessibility improvements */
+
+/* Clear, high-contrast focus indicator for keyboard users */
+
+a:focus, button:focus, input:focus {
+  outline: 3px solid #1b5e20;
+  outline-offset: 2px;
+}
+
+/* Media query so the page is usable on small screens / mobile devices
+   (the original min-width of 1024px forced sideways scrolling) */
+
+@media (max-width: 1024px) {
+  body {
+    width: 95%;
+    min-width: 0;
+  }
+
+  nav, main {
+    flex-direction: column;
+  }
+
+  nav {
+    height: auto;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+  }
+
+  nav li {
+    padding: 0.5rem 0;
+  }
+
+  nav .search {
+    padding: 1rem 2em;
+  }
+
+  article {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+
+  audio, .transcript {
+    width: 100%;
+  }
+
+  .comment-form .flex-pair {
+    flex-direction: column;
+    padding: 0 0 1rem;
+  }
+
+  .comment-form label {
+    text-align: left;
+  }
+
+  .comment-form input {
+    margin-left: 0;
+  }
+
+  .comment-form input[type="submit"] {
+    width: 100%;
+  }
 }

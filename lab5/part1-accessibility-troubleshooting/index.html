@@ -9,9 +9,9 @@ Date: 13 December 2026
 Wildlife website article page ("The trouble with Bears") from the MDN
 Accessibility troubleshooting assessment, used to find and fix accessibility problems.
 -->
-    <meta name="viewport" content="width=device-width">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Accessibility assessment</title>
+    <title>The trouble with Bears - Accessibility assessment</title>
     <link href="https://fonts.googleapis.com/css?family=Open+Sans+Condensed:300%7CSonsie+One" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
   </head>
@@ -130,18 +130,18 @@ Accessibility troubleshooting assessment, used to find and fix accessibility pro
             <form class="comment-form">
               <div class="flex-pair">
                 <label for="name">Your name:</label>
-                <input type="text" name="name" id="name" placeholder="Enter your name">
+                <input type="text" name="name" id="name" placeholder="Enter your name" required>
               </div>
               <div class="flex-pair">
                 <label for="comment">Your comment:</label>
-                <input type="text" name="comment" id="comment" placeholder="Enter your comment">
+                <input type="text" name="comment" id="comment" placeholder="Enter your comment" required>
               </div>
               <div>
                 <input type="submit" value="Submit comment">
               </div>
             </form>
 
-            <h2>Comments</h2>
+            <h2 class="comments-heading" aria-live="polite">Comments (1 available)</h2>
 
             <ul class="comment-container">
 

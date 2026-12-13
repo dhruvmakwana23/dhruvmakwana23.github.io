@@ -34,6 +34,14 @@ const form = document.querySelector('.comment-form');
 const nameField = document.querySelector('#name');
 const commentField = document.querySelector('#comment');
 const list = document.querySelector('.comment-container');
+const commentsHeading = document.querySelector('.comments-heading');
+
+// update the "Comments" heading so screen reader users are told how many
+// comments are available (the heading is an aria-live region)
+function updateCommentCount() {
+  const count = list.querySelectorAll('li').length;
+  commentsHeading.textContent = 'Comments (' + count + ' available)';
+}
 
 form.onsubmit = function(e) {
   e.preventDefault();
@@ -41,6 +49,16 @@ form.onsubmit = function(e) {
 };
 
 function submitComment() {
+  // simple client-side validation: do not add empty comments
+  if(nameField.value.trim() === '') {
+    nameField.focus();
+    return;
+  }
+  if(commentField.value.trim() === '') {
+    commentField.focus();
+    return;
+  }
+
   const listItem = document.createElement('li');
   const namePara = document.createElement('p');
   const commentPara = document.createElement('p');
@@ -56,4 +74,6 @@ function submitComment() {
 
   nameField.value = '';
   commentField.value = '';
+
+  updateCommentCount();
 }
